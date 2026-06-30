@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / Vite
+node_modules/
+dist/
+build/
+.vite/
+.vercel/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+TMP/
+temp/
+backup/
+backups/
+*_backup/
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# Large datasets / HPC outputs
+resultados_10M/
+dataset_10M_completo.csv
+TFG_DATASET_CLASIFICACIONES.csv
+TFG_DATASET_CLASIFICACIONES.csv.gz
+simulaciones_muestras_full.json
+logs/
+slurm-*.out
+*.err
+
+# LaTeX artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

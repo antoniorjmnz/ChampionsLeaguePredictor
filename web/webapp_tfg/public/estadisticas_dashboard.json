@@ -1,0 +1,986 @@
+{
+    "metadata": {
+        "total_simulations": 9996757,
+        "simulated_matches": 1439533008,
+        "skipped_simulations": 9
+    },
+    "averages": {
+        "cut_top8": 14.92,
+        "cut_top24": 9.34,
+        "team_ranking": [
+            {
+                "team": "Manchester City",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Real Madrid",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Bayern München",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Liverpool",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Chelsea",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Borussia Dortmund",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Barcelona",
+                "avg_pts": 14.54
+            },
+            {
+                "team": "Paris Saint-Germain",
+                "avg_pts": 14.53
+            },
+            {
+                "team": "Inter",
+                "avg_pts": 14.53
+            },
+            {
+                "team": "Arsenal",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Bayer Leverkusen",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Atlético de Madrid",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Benfica",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Atalanta",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Villarreal",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Juventus",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Eintracht Frankfurt",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Club Brugge",
+                "avg_pts": 12.19
+            },
+            {
+                "team": "Tottenham",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "PSV",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Ajax",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Napoli",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Sporting CP",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Olympiacos",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Slavia Praha",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Bodo/Glimt",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "Marseille",
+                "avg_pts": 10.35
+            },
+            {
+                "team": "FC Copenhagen",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Monaco",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Galatasaray",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Union Saint-Gilloise",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Qarabag",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Athletic Club",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Newcastle",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Pafos",
+                "avg_pts": 7.7
+            },
+            {
+                "team": "Kairat Almaty",
+                "avg_pts": 7.7
+            }
+        ]
+    },
+    "distributions": {
+        "rank8_histogram": {
+            "15": 4653744,
+            "16": 2233766,
+            "14": 2728667,
+            "13": 264737,
+            "18": 8831,
+            "17": 105981,
+            "12": 979,
+            "19": 52
+        },
+        "rank24_histogram": {
+            "9": 4911089,
+            "10": 4013261,
+            "11": 154004,
+            "8": 900288,
+            "7": 17233,
+            "12": 865,
+            "6": 17
+        },
+        "qualification_probabilities": {
+            "0": {
+                "top8": 0,
+                "top24": 0,
+                "total": 580783
+            },
+            "1": {
+                "top8": 0,
+                "top24": 0,
+                "total": 2058370
+            },
+            "2": {
+                "top8": 0,
+                "top24": 0,
+                "total": 3165029
+            },
+            "3": {
+                "top8": 0,
+                "top24": 0,
+                "total": 5778295
+            },
+            "4": {
+                "top8": 0,
+                "top24": 0,
+                "total": 10945333
+            },
+            "5": {
+                "top8": 0,
+                "top24": 0,
+                "total": 13255954
+            },
+            "6": {
+                "top8": 0,
+                "top24": 17,
+                "total": 16880514
+            },
+            "7": {
+                "top8": 0,
+                "top24": 19402,
+                "total": 24413519
+            },
+            "8": {
+                "top8": 0,
+                "top24": 1251545,
+                "total": 24999252
+            },
+            "9": {
+                "top8": 0,
+                "top24": 10823311,
+                "total": 26599012
+            },
+            "10": {
+                "top8": 0,
+                "top24": 30015433,
+                "total": 33360478
+            },
+            "11": {
+                "top8": 0,
+                "top24": 29502659,
+                "total": 29536840
+            },
+            "12": {
+                "top8": 1056,
+                "top24": 28075767,
+                "total": 28075839
+            },
+            "13": {
+                "top8": 330046,
+                "top24": 32329284,
+                "total": 32329284
+            },
+            "14": {
+                "top8": 4565092,
+                "top24": 23705106,
+                "total": 23705106
+            },
+            "15": {
+                "top8": 13101201,
+                "top24": 20959091,
+                "total": 20959091
+            },
+            "16": {
+                "top8": 20963884,
+                "top24": 22209055,
+                "total": 22209055
+            },
+            "17": {
+                "top8": 11797478,
+                "top24": 11815348,
+                "total": 11815348
+            },
+            "18": {
+                "top8": 10684527,
+                "top24": 10685377,
+                "total": 10685377
+            },
+            "19": {
+                "top8": 9654776,
+                "top24": 9654777,
+                "total": 9654777
+            },
+            "20": {
+                "top8": 2711829,
+                "top24": 2711829,
+                "total": 2711829
+            },
+            "21": {
+                "top8": 3528195,
+                "top24": 3528195,
+                "total": 3528195
+            },
+            "22": {
+                "top8": 1984136,
+                "top24": 1984136,
+                "total": 1984136
+            },
+            "23": {
+                "top8": 8,
+                "top24": 8,
+                "total": 8
+            },
+            "24": {
+                "top8": 651828,
+                "top24": 651828,
+                "total": 651828
+            }
+        },
+        "pot_distribution_top8": {
+            "1": 4.4,
+            "2": 2.26,
+            "3": 1.1,
+            "4": 0.24
+        }
+    },
+    "extremes": {
+        "min_points_top8": {
+            "points": 12,
+            "sim_id": 4653508
+        },
+        "min_points_top24": {
+            "points": 6,
+            "sim_id": 920433
+        },
+        "max_pts_rank9": {
+            "points": 19,
+            "sim_id": 9656885
+        },
+        "giant_tie": {
+            "teams": 15,
+            "pts": 13,
+            "sim_id": 1372716
+        }
+    },
+    "samples": {
+        "1000": [
+            {
+                "rk": 1,
+                "team": "Real Madrid",
+                "pts": 21,
+                "pot": 1
+            },
+            {
+                "rk": 2,
+                "team": "Manchester City",
+                "pts": 17,
+                "pot": 1
+            },
+            {
+                "rk": 3,
+                "team": "Chelsea",
+                "pts": 16,
+                "pot": 1
+            },
+            {
+                "rk": 4,
+                "team": "Paris Saint-Germain",
+                "pts": 16,
+                "pot": 1
+            },
+            {
+                "rk": 5,
+                "team": "Slavia Praha",
+                "pts": 15,
+                "pot": 3
+            },
+            {
+                "rk": 6,
+                "team": "Ajax",
+                "pts": 15,
+                "pot": 3
+            },
+            {
+                "rk": 7,
+                "team": "Club Brugge",
+                "pts": 15,
+                "pot": 2
+            },
+            {
+                "rk": 8,
+                "team": "Atalanta",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 9,
+                "team": "Eintracht Frankfurt",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 10,
+                "team": "Olympiacos",
+                "pts": 14,
+                "pot": 3
+            },
+            {
+                "rk": 11,
+                "team": "Borussia Dortmund",
+                "pts": 14,
+                "pot": 1
+            },
+            {
+                "rk": 12,
+                "team": "Juventus",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 13,
+                "team": "Tottenham",
+                "pts": 13,
+                "pot": 3
+            },
+            {
+                "rk": 14,
+                "team": "Atlético de Madrid",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 15,
+                "team": "Benfica",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 16,
+                "team": "Arsenal",
+                "pts": 12,
+                "pot": 2
+            },
+            {
+                "rk": 17,
+                "team": "Bayern München",
+                "pts": 12,
+                "pot": 1
+            },
+            {
+                "rk": 18,
+                "team": "Inter",
+                "pts": 12,
+                "pot": 1
+            },
+            {
+                "rk": 19,
+                "team": "Marseille",
+                "pts": 12,
+                "pot": 3
+            },
+            {
+                "rk": 20,
+                "team": "Bayer Leverkusen",
+                "pts": 11,
+                "pot": 2
+            },
+            {
+                "rk": 21,
+                "team": "Kairat Almaty",
+                "pts": 11,
+                "pot": 4
+            },
+            {
+                "rk": 22,
+                "team": "Sporting CP",
+                "pts": 11,
+                "pot": 3
+            },
+            {
+                "rk": 23,
+                "team": "Barcelona",
+                "pts": 11,
+                "pot": 1
+            },
+            {
+                "rk": 24,
+                "team": "Bodo/Glimt",
+                "pts": 11,
+                "pot": 3
+            },
+            {
+                "rk": 25,
+                "team": "PSV",
+                "pts": 10,
+                "pot": 3
+            },
+            {
+                "rk": 26,
+                "team": "Villarreal",
+                "pts": 10,
+                "pot": 2
+            },
+            {
+                "rk": 27,
+                "team": "Monaco",
+                "pts": 9,
+                "pot": 4
+            },
+            {
+                "rk": 28,
+                "team": "FC Copenhagen",
+                "pts": 7,
+                "pot": 4
+            },
+            {
+                "rk": 29,
+                "team": "Galatasaray",
+                "pts": 7,
+                "pot": 4
+            },
+            {
+                "rk": 30,
+                "team": "Liverpool",
+                "pts": 7,
+                "pot": 1
+            },
+            {
+                "rk": 31,
+                "team": "Napoli",
+                "pts": 6,
+                "pot": 3
+            },
+            {
+                "rk": 32,
+                "team": "Union Saint-Gilloise",
+                "pts": 4,
+                "pot": 4
+            },
+            {
+                "rk": 33,
+                "team": "Newcastle",
+                "pts": 4,
+                "pot": 4
+            },
+            {
+                "rk": 34,
+                "team": "Pafos",
+                "pts": 4,
+                "pot": 4
+            },
+            {
+                "rk": 35,
+                "team": "Qarabag",
+                "pts": 3,
+                "pot": 4
+            },
+            {
+                "rk": 36,
+                "team": "Athletic Club",
+                "pts": 3,
+                "pot": 4
+            }
+        ],
+        "5000000": [
+            {
+                "rk": 1,
+                "team": "Barcelona",
+                "pts": 18,
+                "pot": 1
+            },
+            {
+                "rk": 2,
+                "team": "Bayer Leverkusen",
+                "pts": 17,
+                "pot": 2
+            },
+            {
+                "rk": 3,
+                "team": "Arsenal",
+                "pts": 17,
+                "pot": 2
+            },
+            {
+                "rk": 4,
+                "team": "Slavia Praha",
+                "pts": 16,
+                "pot": 3
+            },
+            {
+                "rk": 5,
+                "team": "Borussia Dortmund",
+                "pts": 15,
+                "pot": 1
+            },
+            {
+                "rk": 6,
+                "team": "Newcastle",
+                "pts": 15,
+                "pot": 4
+            },
+            {
+                "rk": 7,
+                "team": "PSV",
+                "pts": 15,
+                "pot": 3
+            },
+            {
+                "rk": 8,
+                "team": "Bayern München",
+                "pts": 15,
+                "pot": 1
+            },
+            {
+                "rk": 9,
+                "team": "Paris Saint-Germain",
+                "pts": 15,
+                "pot": 1
+            },
+            {
+                "rk": 10,
+                "team": "Atalanta",
+                "pts": 15,
+                "pot": 2
+            },
+            {
+                "rk": 11,
+                "team": "Atlético de Madrid",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 12,
+                "team": "Club Brugge",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 13,
+                "team": "Chelsea",
+                "pts": 13,
+                "pot": 1
+            },
+            {
+                "rk": 14,
+                "team": "Galatasaray",
+                "pts": 13,
+                "pot": 4
+            },
+            {
+                "rk": 15,
+                "team": "FC Copenhagen",
+                "pts": 12,
+                "pot": 4
+            },
+            {
+                "rk": 16,
+                "team": "Liverpool",
+                "pts": 12,
+                "pot": 1
+            },
+            {
+                "rk": 17,
+                "team": "Napoli",
+                "pts": 12,
+                "pot": 3
+            },
+            {
+                "rk": 18,
+                "team": "Sporting CP",
+                "pts": 12,
+                "pot": 3
+            },
+            {
+                "rk": 19,
+                "team": "Union Saint-Gilloise",
+                "pts": 12,
+                "pot": 4
+            },
+            {
+                "rk": 20,
+                "team": "Villarreal",
+                "pts": 12,
+                "pot": 2
+            },
+            {
+                "rk": 21,
+                "team": "Ajax",
+                "pts": 12,
+                "pot": 3
+            },
+            {
+                "rk": 22,
+                "team": "Juventus",
+                "pts": 11,
+                "pot": 2
+            },
+            {
+                "rk": 23,
+                "team": "Inter",
+                "pts": 11,
+                "pot": 1
+            },
+            {
+                "rk": 24,
+                "team": "Manchester City",
+                "pts": 11,
+                "pot": 1
+            },
+            {
+                "rk": 25,
+                "team": "Tottenham",
+                "pts": 11,
+                "pot": 3
+            },
+            {
+                "rk": 26,
+                "team": "Eintracht Frankfurt",
+                "pts": 11,
+                "pot": 2
+            },
+            {
+                "rk": 27,
+                "team": "Olympiacos",
+                "pts": 9,
+                "pot": 3
+            },
+            {
+                "rk": 28,
+                "team": "Bodo/Glimt",
+                "pts": 9,
+                "pot": 3
+            },
+            {
+                "rk": 29,
+                "team": "Real Madrid",
+                "pts": 8,
+                "pot": 1
+            },
+            {
+                "rk": 30,
+                "team": "Benfica",
+                "pts": 7,
+                "pot": 2
+            },
+            {
+                "rk": 31,
+                "team": "Marseille",
+                "pts": 7,
+                "pot": 3
+            },
+            {
+                "rk": 32,
+                "team": "Monaco",
+                "pts": 6,
+                "pot": 4
+            },
+            {
+                "rk": 33,
+                "team": "Athletic Club",
+                "pts": 6,
+                "pot": 4
+            },
+            {
+                "rk": 34,
+                "team": "Qarabag",
+                "pts": 3,
+                "pot": 4
+            },
+            {
+                "rk": 35,
+                "team": "Pafos",
+                "pts": 3,
+                "pot": 4
+            },
+            {
+                "rk": 36,
+                "team": "Kairat Almaty",
+                "pts": 1,
+                "pot": 4
+            }
+        ],
+        "9999999": [
+            {
+                "rk": 1,
+                "team": "Inter",
+                "pts": 21,
+                "pot": 1
+            },
+            {
+                "rk": 2,
+                "team": "Manchester City",
+                "pts": 19,
+                "pot": 1
+            },
+            {
+                "rk": 3,
+                "team": "Paris Saint-Germain",
+                "pts": 16,
+                "pot": 1
+            },
+            {
+                "rk": 4,
+                "team": "Marseille",
+                "pts": 16,
+                "pot": 3
+            },
+            {
+                "rk": 5,
+                "team": "Chelsea",
+                "pts": 15,
+                "pot": 1
+            },
+            {
+                "rk": 6,
+                "team": "Atalanta",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 7,
+                "team": "Tottenham",
+                "pts": 14,
+                "pot": 3
+            },
+            {
+                "rk": 8,
+                "team": "Benfica",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 9,
+                "team": "Bayern München",
+                "pts": 14,
+                "pot": 1
+            },
+            {
+                "rk": 10,
+                "team": "Bayer Leverkusen",
+                "pts": 14,
+                "pot": 2
+            },
+            {
+                "rk": 11,
+                "team": "Ajax",
+                "pts": 13,
+                "pot": 3
+            },
+            {
+                "rk": 12,
+                "team": "Borussia Dortmund",
+                "pts": 13,
+                "pot": 1
+            },
+            {
+                "rk": 13,
+                "team": "Club Brugge",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 14,
+                "team": "Napoli",
+                "pts": 13,
+                "pot": 3
+            },
+            {
+                "rk": 15,
+                "team": "Juventus",
+                "pts": 13,
+                "pot": 2
+            },
+            {
+                "rk": 16,
+                "team": "Real Madrid",
+                "pts": 13,
+                "pot": 1
+            },
+            {
+                "rk": 17,
+                "team": "Barcelona",
+                "pts": 12,
+                "pot": 1
+            },
+            {
+                "rk": 18,
+                "team": "Atlético de Madrid",
+                "pts": 12,
+                "pot": 2
+            },
+            {
+                "rk": 19,
+                "team": "Liverpool",
+                "pts": 12,
+                "pot": 1
+            },
+            {
+                "rk": 20,
+                "team": "Qarabag",
+                "pts": 11,
+                "pot": 4
+            },
+            {
+                "rk": 21,
+                "team": "Union Saint-Gilloise",
+                "pts": 10,
+                "pot": 4
+            },
+            {
+                "rk": 22,
+                "team": "Bodo/Glimt",
+                "pts": 9,
+                "pot": 3
+            },
+            {
+                "rk": 23,
+                "team": "Galatasaray",
+                "pts": 9,
+                "pot": 4
+            },
+            {
+                "rk": 24,
+                "team": "Eintracht Frankfurt",
+                "pts": 9,
+                "pot": 2
+            },
+            {
+                "rk": 25,
+                "team": "Arsenal",
+                "pts": 9,
+                "pot": 2
+            },
+            {
+                "rk": 26,
+                "team": "Villarreal",
+                "pts": 8,
+                "pot": 2
+            },
+            {
+                "rk": 27,
+                "team": "Sporting CP",
+                "pts": 8,
+                "pot": 3
+            },
+            {
+                "rk": 28,
+                "team": "PSV",
+                "pts": 8,
+                "pot": 3
+            },
+            {
+                "rk": 29,
+                "team": "Athletic Club",
+                "pts": 8,
+                "pot": 4
+            },
+            {
+                "rk": 30,
+                "team": "Pafos",
+                "pts": 7,
+                "pot": 4
+            },
+            {
+                "rk": 31,
+                "team": "Kairat Almaty",
+                "pts": 7,
+                "pot": 4
+            },
+            {
+                "rk": 32,
+                "team": "Slavia Praha",
+                "pts": 6,
+                "pot": 3
+            },
+            {
+                "rk": 33,
+                "team": "Olympiacos",
+                "pts": 6,
+                "pot": 3
+            },
+            {
+                "rk": 34,
+                "team": "FC Copenhagen",
+                "pts": 5,
+                "pot": 4
+            },
+            {
+                "rk": 35,
+                "team": "Newcastle",
+                "pts": 5,
+                "pot": 4
+            },
+            {
+                "rk": 36,
+                "team": "Monaco",
+                "pts": 3,
+                "pot": 4
+            }
+        ]
+    }
+}
